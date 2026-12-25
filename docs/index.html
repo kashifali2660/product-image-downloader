@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amazon &amp; Temu Image Downloader: every product photo in one ZIP</title>
+<meta name="description" content="Free Chrome extension that saves all full-size main product images from Amazon and Temu as a ZIP. Works on the open page or a pasted list of links.">
+<link rel="canonical" href="https://kashifali2660.github.io/product-image-downloader/">
+<link rel="icon" href="assets/icon-128.png" type="image/png">
+<link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Amazon &amp; Temu Image Downloader: every product photo in one ZIP">
+<meta property="og:description" content="Free Chrome extension that saves all full-size main product images from Amazon and Temu as a ZIP. Works on the open page or a pasted list of links.">
+<meta property="og:url" content="https://kashifali2660.github.io/product-image-downloader/">
+<meta property="og:image" content="https://kashifali2660.github.io/product-image-downloader/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Product Image Downloader for Amazon & Temu", "url": "https://kashifali2660.github.io/product-image-downloader/", "applicationCategory": "BrowserApplication", "operatingSystem": "Chrome, Edge, Brave", "description": "Free Chrome extension that saves all full-size main product images from Amazon and Temu as a ZIP. Works on the open page or a pasted list of links.", "installUrl": "https://chromewebstore.google.com/detail/product-image-downloader/oopgfmobhenndoaklcmfbfjgjommgdpl", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is it free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. There is no account, trial or payment."}}, {"@type": "Question", "name": "Which browsers does it work in?", "acceptedAnswer": {"@type": "Answer", "text": "Chrome, and other Chromium browsers on a computer such as Microsoft Edge and Brave. It doesn't work on phones, Firefox or Safari."}}, {"@type": "Question", "name": "Are the images full size?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It saves the largest version the product gallery offers instead of the small previews. If the seller uploaded a small photo, the saved photo is that same size."}}, {"@type": "Question", "name": "Which images does it save?", "acceptedAnswer": {"@type": "Answer", "text": "The main gallery photos for the colour or size you picked. It doesn't save videos, customer review photos, or the pictures further down in the product description."}}, {"@type": "Question", "name": "Which Amazon sites are supported?", "acceptedAnswer": {"@type": "Answer", "text": "Amazon stores worldwide, including .com, .co.uk, .de, .fr, .it, .es, .ca, .com.au, .co.jp, .in and .ae. Short amzn.to and a.co links work too."}}, {"@type": "Question", "name": "Does it collect my data?", "acceptedAnswer": {"@type": "Answer", "text": "No. It has no tracking or analytics. Everything runs in your browser, which only contacts Amazon and Temu to load the products you ask for."}}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="./"><img src="assets/icon-128.png" alt="" width="28" height="28">Product Image Downloader</a>
+  <nav aria-label="Guides"><ul><li><a href="download-amazon-product-images.html">Amazon</a></li><li><a href="download-temu-product-images.html">Temu</a></li><li><a href="bulk-download-product-images.html">Bulk</a></li></ul></nav>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="pitch">
+    <h1>Every product photo, in one ZIP</h1>
+    <p class="lede">A free Chrome extension that saves the full-size gallery photos from any Amazon or Temu product. Open the page, or paste a whole list of links.</p>
+    <p><a class="btn" href="https://chromewebstore.google.com/detail/product-image-downloader/oopgfmobhenndoaklcmfbfjgjommgdpl?utm_source=website&amp;utm_medium=hero">Add to Chrome, free</a></p>
+    <p class="small">No account. No tracking. Also runs in Edge and Brave.</p>
+  </div>
+  <div class="demo" id="demo" aria-label="Demo of the extension">
+    <p class="demo-title">Enamel mug, green</p>
+    <div class="sheet" id="sheet"></div>
+    <button class="btn" id="save" type="button">Download ZIP (8 images)</button>
+    <p class="demo-note" id="note" aria-live="polite">Try it: click a photo to skip it.</p>
+  </div>
+</section>
+
+<section class="bulk">
+  <div>
+    <h2>Paste the list. Walk away.</h2>
+    <p>Got 40 products to do? Paste the links, one per line. Each product becomes its own ZIP, named after the product. Close the popup and it keeps working.</p>
+    <p><a href="bulk-download-product-images.html">How to bulk download from a list</a></p>
+  </div>
+  <table>
+    <caption class="hide">Pasted links and the files they become</caption>
+    <thead><tr><th scope="col">You paste</th><th scope="col">You get</th></tr></thead>
+    <tbody>
+      <tr><td>amazon.co.uk/dp/…</td><td>Enamel mug, green.zip</td></tr>
+      <tr><td>amzn.to/…</td><td>Desk lamp, brass.zip</td></tr>
+      <tr><td>amazon.de/dp/…</td><td>Canvas tote, large.zip</td></tr>
+      <tr><td>temu.com/…</td><td>Oak photo frame, A4.zip</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="split">
+  <div><h2>What it saves</h2><ul>
+    <li>All main gallery photos</li><li>The largest size on offer</li><li>The colour, size or style you selected</li><li>Files numbered in gallery order: 01, 02, 03</li></ul></div>
+  <div><h2>What it doesn't</h2><ul>
+    <li>Product videos</li><li>Customer review photos</li><li>Pictures inside the product description</li><li>Other colours, unless you add their links</li></ul></div>
+</section>
+
+<section class="guides"><h2>Guides</h2><ul><li><a href="download-amazon-product-images.html">Download all images from an Amazon listing</a><span>One click for the whole gallery, or by hand for a single photo.</span></li><li><a href="download-temu-product-images.html">Download Temu product images</a><span>Save the photos at original size, and what to do about the puzzle.</span></li><li><a href="bulk-download-product-images.html">Bulk download from a list of links</a><span>Turn a spreadsheet of products into one ZIP per product.</span></li></ul></section>
+
+<section><h2>Questions</h2><div class="faq"><details><summary>Is it free?</summary><p>Yes. There is no account, trial or payment.</p></details><details><summary>Which browsers does it work in?</summary><p>Chrome, and other Chromium browsers on a computer such as Microsoft Edge and Brave. It doesn&#x27;t work on phones, Firefox or Safari.</p></details><details><summary>Are the images full size?</summary><p>Yes. It saves the largest version the product gallery offers instead of the small previews. If the seller uploaded a small photo, the saved photo is that same size.</p></details><details><summary>Which images does it save?</summary><p>The main gallery photos for the colour or size you picked. It doesn&#x27;t save videos, customer review photos, or the pictures further down in the product description.</p></details><details><summary>Which Amazon sites are supported?</summary><p>Amazon stores worldwide, including .com, .co.uk, .de, .fr, .it, .es, .ca, .com.au, .co.jp, .in and .ae. Short amzn.to and a.co links work too.</p></details><details><summary>Does it collect my data?</summary><p>No. It has no tracking or analytics. Everything runs in your browser, which only contacts Amazon and Temu to load the products you ask for.</p></details></div></section>
+<section class="rights"><h2>Before you use the photos</h2>
+<p>Product photos usually belong to the brand, seller or photographer. Downloading a photo doesn't give you the right to publish it. Use your own listings, or get permission from the owner, before putting images in a shop or an advert.</p></section>
+<section class="end"><h2>Get the photos you came for</h2><p><a class="btn" href="https://chromewebstore.google.com/detail/product-image-downloader/oopgfmobhenndoaklcmfbfjgjommgdpl?utm_source=website&amp;utm_medium=home-end">Add to Chrome, free</a></p></section>
+</main>
+<footer>
+  <p><a href="https://chromewebstore.google.com/detail/product-image-downloader/oopgfmobhenndoaklcmfbfjgjommgdpl/support">Report a problem</a> <a href="privacy.html">Privacy policy</a> <a href="https://chromewebstore.google.com/detail/product-image-downloader/oopgfmobhenndoaklcmfbfjgjommgdpl?utm_source=website&amp;utm_medium=footer">Chrome Web Store</a></p>
+  <p>Not affiliated with, endorsed by, or sponsored by Amazon.com, Inc., Temu, or their affiliates. Amazon and Temu are trademarks of their respective owners.</p>
+</footer>
+<script src="assets/demo.js"></script>
+</body>
+</html>

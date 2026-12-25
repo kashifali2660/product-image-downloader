@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to bulk download product images from a list of links or ASINs</title>
+<meta name="description" content="Turn a spreadsheet of Amazon or Temu products into one ZIP of full-size images per product. Includes a formula that turns ASINs into links.">
+<link rel="canonical" href="https://kashifali2660.github.io/product-image-downloader/bulk-download-product-images.html">
+<link rel="icon" href="assets/icon-128.png" type="image/png">
+<link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<meta property="og:type" content="website">
+<meta property="og:title" content="How to bulk download product images from a list of links or ASINs">
+<meta property="og:description" content="Turn a spreadsheet of Amazon or Temu products into one ZIP of full-size images per product. Includes a formula that turns ASINs into links.">
+<meta property="og:url" content="https://kashifali2660.github.io/product-image-downloader/bulk-download-product-images.html">
+<meta property="og:image" content="https://kashifali2660.github.io/product-image-downloader/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I paste ASINs instead of links?", "acceptedAnswer": {"@type": "Answer", "text": "Not directly. Turn each ASIN into a link first by putting https://www.amazon.com/dp/ in front of it. A spreadsheet formula can do the whole column."}}, {"@type": "Question", "name": "Is there a limit on the number of links?", "acceptedAnswer": {"@type": "Answer", "text": "The extension doesn't set one. Start with a small batch, because Amazon or Temu may ask you to confirm you're a person after many pages."}}, {"@type": "Question", "name": "Can I mix Amazon and Temu links?", "acceptedAnswer": {"@type": "Answer", "text": "Paste them in separate tabs of the popup. Both lists can wait in the same queue."}}, {"@type": "Question", "name": "Do I have to keep the popup open?", "acceptedAnswer": {"@type": "Answer", "text": "No. Close it and the downloads continue. The icon shows how many products are left. Keep the browser itself open."}}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="./"><img src="assets/icon-128.png" alt="" width="28" height="28">Product Image Downloader</a>
+  <nav aria-label="Guides"><ul><li><a href="download-amazon-product-images.html">Amazon</a></li><li><a href="download-temu-product-images.html">Temu</a></li><li><a href="bulk-download-product-images.html" aria-current="page">Bulk</a></li></ul></nav>
+</header>
+<main id="main">
+<article>
+<h1>How to bulk download product images from a list</h1>
+<p class="lede">Copy a column of product links, paste it into the extension, and press Download all. You get one ZIP per product, each named after the product.</p>
+<h2>Download a whole list</h2>
+<ol class="steps">
+<li>Add <a href="https://chromewebstore.google.com/detail/product-image-downloader/oopgfmobhenndoaklcmfbfjgjommgdpl?utm_source=website&amp;utm_medium=bulk-guide-text">Product Image Downloader</a> to Chrome, Edge or Brave.</li>
+<li>Copy your product links, one per line. A spreadsheet column works.</li>
+<li>Click the orange extension icon and choose the Amazon or Temu tab.</li>
+<li>Paste the links and press <strong>Download all</strong>.</li>
+<li>Close the popup if you like. The icon counts down the products left.</li>
+</ol>
+<p><a class="btn" href="https://chromewebstore.google.com/detail/product-image-downloader/oopgfmobhenndoaklcmfbfjgjommgdpl?utm_source=website&amp;utm_medium=bulk-guide">Add to Chrome, free</a></p>
+<h2>Only have ASINs? Make links first</h2>
+<p>With your ASINs in column A of Excel or Google Sheets, put this in B2 and drag it down:</p>
+<pre><code>="https://www.amazon.com/dp/"&amp;A2</code></pre>
+<p>For another country, change the ending, for example <code>amazon.co.uk</code>. Then copy column B into the extension.</p>
+<h2>If some links fail</h2>
+<div class="scroll"><table class="plain"><thead><tr><th scope="col">Message</th><th scope="col">What to do</th></tr></thead><tbody>
+<tr><td>Amazon CAPTCHA</td><td>Open Amazon in a tab, solve it, then press Retry failed.</td></tr>
+<tr><td>Temu verification</td><td>Open Temu in a tab, complete the puzzle, then press Retry failed.</td></tr>
+<tr><td>Not a product link</td><td>Use the product's own page, not a search or shop page.</td></tr>
+<tr><td>No product images found</td><td>Open the link. The product may have been removed.</td></tr></tbody></table></div>
+<h2>Good to know</h2>
+<ul><li>Repeated links are only downloaded once.</li><li>You can add more links while a list is running.</li>
+<li>For several colours of one product, paste the link for each colour.</li><li>Chrome may ask where to save every file. Turn that off in Chrome's download settings before a big list.</li></ul>
+<h2>Common questions</h2><div class="faq"><details><summary>Can I paste ASINs instead of links?</summary><p>Not directly. Turn each ASIN into a link first by putting https://www.amazon.com/dp/ in front of it. A spreadsheet formula can do the whole column.</p></details><details><summary>Is there a limit on the number of links?</summary><p>The extension doesn&#x27;t set one. Start with a small batch, because Amazon or Temu may ask you to confirm you&#x27;re a person after many pages.</p></details><details><summary>Can I mix Amazon and Temu links?</summary><p>Paste them in separate tabs of the popup. Both lists can wait in the same queue.</p></details><details><summary>Do I have to keep the popup open?</summary><p>No. Close it and the downloads continue. The icon shows how many products are left. Keep the browser itself open.</p></details></div>
+<section class="rights"><h2>Before you use the photos</h2>
+<p>Product photos usually belong to the brand, seller or photographer. Downloading a photo doesn't give you the right to publish it. Use your own listings, or get permission from the owner, before putting images in a shop or an advert.</p></section>
+</article><section class="guides"><h2>More guides</h2><ul><li><a href="download-amazon-product-images.html">Download all images from an Amazon listing</a><span>One click for the whole gallery, or by hand for a single photo.</span></li><li><a href="download-temu-product-images.html">Download Temu product images</a><span>Save the photos at original size, and what to do about the puzzle.</span></li></ul></section>
+</main>
+<footer>
+  <p><a href="https://chromewebstore.google.com/detail/product-image-downloader/oopgfmobhenndoaklcmfbfjgjommgdpl/support">Report a problem</a> <a href="privacy.html">Privacy policy</a> <a href="https://chromewebstore.google.com/detail/product-image-downloader/oopgfmobhenndoaklcmfbfjgjommgdpl?utm_source=website&amp;utm_medium=footer">Chrome Web Store</a></p>
+  <p>Not affiliated with, endorsed by, or sponsored by Amazon.com, Inc., Temu, or their affiliates. Amazon and Temu are trademarks of their respective owners.</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,27 @@
+Privacy Policy - Product Image Downloader for Amazon & Temu
+
+Last updated: 25 December 2026
+
+Product Image Downloader for Amazon & Temu ("the extension") does not collect, sell, or share any personal data.
+
+What the extension accesses
+- When you click the extension icon on an Amazon or Temu product page, it reads that page to find the product's main images.
+- When you paste product links, it opens or fetches those Amazon or Temu product pages to find their images.
+- It downloads the product images from Amazon's and Temu's image servers and saves them as a ZIP file in your Downloads folder.
+
+What the extension stores on your computer
+- While a bulk download is running, its progress (the links you pasted and their status) is kept in the browser's session storage so the popup can show it. This is cleared when the browser closes.
+- Which site tab (Amazon or Temu) you used last, so the popup opens on it.
+- How many ZIP files you have saved, and whether you have used or closed the review link. This is only used to decide when to show the review link.
+None of this leaves your computer. Removing the extension deletes it.
+
+What the extension does not do
+- It has no account or sign-in.
+- It does not use analytics, tracking, or advertising.
+- It does not send any data to the developer or to any third party. The only network requests it makes are to Amazon and Temu, to load the product pages and images you asked for.
+- "Write a review" and "Report a problem" open the extension's Chrome Web Store page in a new tab, and only when you click them.
+
+Contact
+For questions about this policy, contact the developer through the support link on the extension's Chrome Web Store page.
+
+This extension is not affiliated with, endorsed by, or sponsored by Amazon.com, Inc., Temu, or their affiliates.
